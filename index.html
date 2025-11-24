@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>马克思主义基本原理宣传 | 理论之光</title>
+    <!-- 引入Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入Font Awesome图标 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- 自定义配置 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#C92A2A', // 主题红
+                        secondary: '#1864AB', // 辅助蓝
+                        dark: '#212529', // 深色文本
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+            }
+            .bg-gradient-overlay {
+                background: linear-gradient(to bottom, rgba(0,0,0,0.7), rgba(0,0,0,0.5));
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-dark">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#" class="flex items-center gap-2">
+                <i class="fa-solid fa-book-open text-primary text-2xl"></i>
+                <span class="text-xl font-bold text-primary">理论之光</span>
+            </a>
+            <div class="hidden md:flex gap-6">
+                <a href="#core" class="hover:text-primary transition-colors">核心原理</a>
+                <a href="#concepts" class="hover:text-primary transition-colors">重要概念</a>
+                <a href="#value" class="hover:text-primary transition-colors">当代价值</a>
+            </div>
+            <button class="md:hidden text-dark">
+                <i class="fa-solid fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 英雄区 -->
+    <header class="pt-16 bg-cover bg-center h-[60vh] flex items-center" style="background-image: url('https://picsum.photos/id/1041/1920/1080');">
+        <div class="bg-gradient-overlay w-full h-full flex items-center">
+            <div class="container mx-auto px-4 text-white">
+                <h1 class="text-[clamp(2rem,5vw,4rem)] font-bold text-shadow mb-4">马克思主义基本原理</h1>
+                <p class="text-[clamp(1rem,2vw,1.25rem)] max-w-2xl text-shadow">
+                    揭示自然、社会和思维发展规律的科学理论体系，是无产阶级和人类解放的思想武器
+                </p>
+                <a href="#core" class="mt-6 inline-block bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded transition-colors">
+                    深入学习 <i class="fa-solid fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 核心原理部分 -->
+    <section id="core" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold text-dark">核心原理体系</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 辩证唯物主义 -->
+                <div class="bg-gray-50 rounded-lg shadow-sm p-6 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-atom text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">辩证唯物主义</h3>
+                    <p class="text-gray-600">
+                        世界本原是物质，物质决定意识，意识反作用于物质；事物发展遵循对立统一、质量互变、否定之否定规律，强调实践是认识的基础。
+                    </p>
+                </div>
+
+                <!-- 历史唯物主义 -->
+                <div class="bg-gray-50 rounded-lg shadow-sm p-6 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-landmark text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">历史唯物主义</h3>
+                    <p class="text-gray-600">
+                        社会存在决定社会意识，生产力决定生产关系，经济基础决定上层建筑；人类社会发展是自然历史过程，阶级斗争是阶级社会发展的直接动力。
+                    </p>
+                </div>
+
+                <!-- 剩余价值理论 -->
+                <div class="bg-gray-50 rounded-lg shadow-sm p-6 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-sack-dollar text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">剩余价值理论</h3>
+                    <p class="text-gray-600">
+                        揭示资本主义剥削的秘密：雇佣工人创造的价值超过其劳动力价值的部分即为剩余价值，是资本家利润的来源，暴露了资本主义生产方式的内在矛盾。
+                    </p>
+                </div>
+
+                <!-- 科学社会主义 -->
+                <div class="bg-gray-50 rounded-lg shadow-sm p-6 hover:shadow-md transition-shadow md:col-span-2 lg:col-span-1">
+                    <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-earth-asia text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">科学社会主义</h3>
+                    <p class="text-gray-600">
+                        论证了无产阶级推翻资本主义、建立社会主义并最终实现共产主义的历史必然性，指明了无产阶级政党的领导和无产阶级专政的必要性。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 重要概念解析 -->
+    <section id="concepts" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold text-dark">重要概念解析</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mt-4"></div>
+            </div>
+
+            <div class="flex flex-col lg:flex-row gap-8 items-center">
+                <div class="lg:w-1/2">
+                    <img src="https://picsum.photos/id/1070/800/600" alt="马克思主义理论研究" class="rounded-lg shadow-md w-full h-auto">
+                </div>
+                <div class="lg:w-1/2 space-y-6">
+                    <div>
+                        <h3 class="text-xl font-semibold flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check text-primary"></i> 实践
+                        </h3>
+                        <p class="text-gray-600 mt-2">
+                            人类能动地改造世界的社会性物质活动，是认识的来源、发展动力、检验标准和目的。
+                        </p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check text-primary"></i> 矛盾
+                        </h3>
+                        <p class="text-gray-600 mt-2">
+                            事物内部或事物之间对立统一的关系，是事物发展的根本动力，分为主要矛盾与次要矛盾、矛盾的主要方面与次要方面。
+                        </p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check text-primary"></i> 生产力与生产关系
+                        </h3>
+                        <p class="text-gray-600 mt-2">
+                            生产力是人类改造自然的能力（包括劳动者、劳动资料、劳动对象）；生产关系是生产过程中形成的社会关系，二者的矛盾运动推动社会发展。
+                        </p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check text-primary"></i> 共产主义
+                        </h3>
+                        <p class="text-gray-600 mt-2">
+                            人类最理想的社会形态，实现生产资料公有制、消灭阶级和剥削，每个人自由而全面的发展是一切人自由发展的条件。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 当代价值部分 -->
+    <section id="value" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold text-dark">当代价值与实践意义</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-secondary/5 rounded-lg p-6 border-l-4 border-secondary">
+                    <h3 class="text-xl font-semibold mb-3">指导中国特色社会主义实践</h3>
+                    <p class="text-gray-600">
+                        马克思主义基本原理与中国具体实际相结合，形成了毛泽东思想、邓小平理论、“三个代表”重要思想、科学发展观、习近平新时代中国特色社会主义思想，指引中国实现了从站起来、富起来到强起来的伟大飞跃。
+                    </p>
+                </div>
+                <div class="bg-secondary/5 rounded-lg p-6 border-l-4 border-secondary">
+                    <h3 class="text-xl font-semibold mb-3">破解全球性问题的思想工具</h3>
+                    <p class="text-gray-600">
+                        马克思主义关于人与自然关系、世界历史发展的理论，为应对气候变化、贫富差距、霸权主义等全球性挑战提供了科学视角，推动构建人类命运共同体。
+                    </p>
+                </div>
+                <div class="bg-secondary/5 rounded-lg p-6 border-l-4 border-secondary">
+                    <h3 class="text-xl font-semibold mb-3">个人成长的科学世界观</h3>
+                    <p class="text-gray-600">
+                        马克思主义的辩证思维方法帮助人们正确认识世界、分析问题，树立正确的人生观、价值观，在实践中实现个人价值与社会价值的统一。
+                    </p>
+                </div>
+                <div class="bg-secondary/5 rounded-lg p-6 border-l-4 border-secondary">
+                    <h3 class="text-xl font-semibold mb-3">推动人类文明进步的理论动力</h3>
+                    <p class="text-gray-600">
+                        马克思主义始终站在无产阶级和人类解放的立场，批判资本主义的弊端，为人类社会发展指明方向，成为推动文明进步的重要精神力量。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 引用名言 -->
+    <section class="py-12 bg-primary/10">
+        <div class="container mx-auto px-4 text-center">
+            <blockquote class="text-xl md:text-2xl italic text-dark max-w-3xl mx-auto">
+                “哲学家们只是用不同的方式解释世界，而问题在于改变世界。”
+            </blockquote>
+            <p class="mt-4 text-gray-600 font-semibold">——卡尔·马克思《关于费尔巴哈的提纲》</p>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <div class="flex items-center gap-2 justify-center md:justify-start">
+                        <i class="fa-solid fa-book-open text-primary text-xl"></i>
+                        <span class="text-xl font-bold">理论之光</span>
+                    </div>
+                    <p class="text-gray-400 mt-2 text-center md:text-left">马克思主义基本原理学习宣传平台</p>
+                </div>
+                <div class="flex gap-4">
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa-solid fa-globe text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa-solid fa-book text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa-solid fa-envelope text-xl"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400">
+                © 2025 理论之光 · 马克思主义基本原理宣传网页|所有权归刘胤所有
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button id="backToTop" class="fixed bottom-6 right-6 bg-primary hover:bg-primary/90 text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg transition-all opacity-0 invisible">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script>
+        // 返回顶部功能
+        const backToTopBtn = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTopBtn.classList.remove('opacity-0', 'invisible');
+                backToTopBtn.classList.add('opacity-100', 'visible');
+            } else {
+                backToTopBtn.classList.add('opacity-0', 'invisible');
+                backToTopBtn.classList.remove('opacity-100', 'visible');
+            }
+        });
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
